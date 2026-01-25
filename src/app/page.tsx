@@ -28,7 +28,54 @@ import {
 export default function Home() {
   
   const investments=[
-{
+    {
+      title: "Hemo",
+      description: "LLM chat interface",
+      href: "https://visnkmr.github.io/hemo",
+      icon: TrendingUp,
+      color: "text-emerald-600",
+      bgColor: "bg-emerald-50",
+    },{
+       title: "equitywallet",
+       description: "stock tag and monitor portfolio per tag",
+       href: "https://visnkmr.github.io/equitywallet",
+       icon: TrendingUp,
+       stats: "Strategy Tool",
+       color: "text-green-600",
+       bgColor: "bg-green-50",
+     },{
+       title: "mf tracker",
+       description: "for educational use only.",
+       href: "https://visnkmr.github.io/fundwallet",
+       icon: TrendingUp,
+       stats: "Strategy Tool",
+       color: "text-green-600",
+       bgColor: "bg-green-50",
+     },{
+       title: "custom0d",
+       description: "chrome extension for educational use only.",
+       href: "https://github.com/visnkmr/custom0d",
+       icon: TrendingUp,
+       stats: "Strategy Tool",
+       color: "text-green-600",
+       bgColor: "bg-green-50",
+     },{
+      title: "compare processors",
+      description: "Compare processors",
+      href: "https://visnkmr.github.io/sortedprocs",
+      icon: TrendingUp,
+      color: "text-emerald-600",
+      bgColor: "bg-emerald-50",
+    },
+    {
+      title: "compare cars",
+      description: "Compare processors",
+      href: "https://visnkmr.github.io/sortedcars",
+      icon: TrendingUp,
+      color: "text-emerald-600",
+      bgColor: "bg-emerald-50",
+    },
+    {
       title: "Mutual Funds",
       description: "Search and analyze mutual fund performance with XIRR",
       href: "https://visnkmr.github.io/rechargemonitor/mutual-funds",
@@ -36,7 +83,7 @@ export default function Home() {
       color: "text-emerald-600",
       bgColor: "bg-emerald-50",
     },
-     {
+    {
       title: "SIP Calculator",
       description: "Calculate Systematic Investment Plan returns",
       href: "https://visnkmr.github.io/rechargemonitor/sip",
@@ -93,33 +140,17 @@ export default function Home() {
        color: "text-green-600",
        bgColor: "bg-green-50",
      },{
+       title: "stock tracker",
+       description: "Local only stock price tracker for educational use only.",
+       href: "https://github.com/visnkmr/candlereplaytest/tree/addstockmon",
+       icon: TrendingUp,
+       stats: "Strategy Tool",
+       color: "text-green-600",
+       bgColor: "bg-green-50",
+     },,{
        title: "gold bond tracker",
        description: "Local only gold bond price tracker for educational use only.",
        href: "https://github.com/visnkmr/candlereplaytest/tree/trendanalysis/src/app/gold-bonds",
-       icon: TrendingUp,
-       stats: "Strategy Tool",
-       color: "text-green-600",
-       bgColor: "bg-green-50",
-     },{
-       title: "equitywallet",
-       description: "stock tag and monitor portfolio per tag",
-       href: "https://visnkmr.github.io/equitywallet",
-       icon: TrendingUp,
-       stats: "Strategy Tool",
-       color: "text-green-600",
-       bgColor: "bg-green-50",
-     },{
-       title: "mf tracker",
-       description: "for educational use only.",
-       href: "https://visnkmr.github.io/fundwallet",
-       icon: TrendingUp,
-       stats: "Strategy Tool",
-       color: "text-green-600",
-       bgColor: "bg-green-50",
-     },{
-       title: "custom0d",
-       description: "chrome extension for educational use only.",
-       href: "https://github.com/visnkmr/custom0d",
        icon: TrendingUp,
        stats: "Strategy Tool",
        color: "text-green-600",
